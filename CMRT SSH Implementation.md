@@ -153,7 +153,227 @@ This device's IP Address: 122.63.67.51
   
 Finished: Log-out of VIP services account.
 
+## Simple Password access with SSH Config fiel
+
+Example of setting up a PC to have password based SSH into cmrt
+```
+ian@laptop:~$ ls /home/ian/.ssh
+authorized_keys
+ian@laptop:~$ cat /home/ian/.ssh/authorized_keys 
+ian@laptop:~$ ls /home/ian/.ssh -l
+total 0
+-rw------- 1 ian ian 0 Dec  3 22:53 authorized_keys
+ian@laptop:~$ 
 
 
+ian@laptop:~$ ssh
+ssh          ssh-agent    ssh-copy-id  ssh-keyscan  
+ssh-add      ssh-argv0    ssh-keygen   
+ian@laptop:~$ ssh
 
+$ apt search ssh | grep install
+
+openssh-client/resolute-updates,resolute-security,now 1:10.2p1-2ubuntu3.8 amd64 [installed,automatic]
+
+===
+
+ian@laptop:~$ sudo apt install --reinstall openssh-client
+[sudo: authenticate] Password:      
+Summary:                        
+  Upgrading: 0, Installing: 0, Reinstalling: 1, Removing: 0, Not Upgrading: 0
+  Download size: 936 kB
+  Space needed: 0 B / 96.9 GB available
+
+Get:1 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 openssh-client amd64 1:10.2p1-2ubuntu3.8 [936 kB]
+Fetched 936 kB in 4s (258 kB/s)                            
+(Reading database… 321565 files and directories currently installed.)
+Preparing to unpack …/openssh-client_1%3a10.2p1-2ubuntu3.8_amd64.deb…
+Unpacking openssh-client (1:10.2p1-2ubuntu3.8) over (1:10.2p1-2ubuntu3.8)…
+Setting up openssh-client (1:10.2p1-2ubuntu3.8)…
+Processing triggers for man-db (2.13.1-1build1)…
+ian@laptop:~$ 
+
+===
+
+ian@laptop:~$ ls /home/ian/.ssh -l
+total 0
+-rw------- 1 ian ian 0 Dec  3 22:53 authorized_keys
+ian@laptop:~$ 
+
+
+===
+
+[cmrailtr@s03dd ~]$ ls -la .ssh/
+total 36
+drwx------  3 cmrailtr cmrailtr 4096 May 17  2026 .
+drwx--x--x 40 cmrailtr cmrailtr 4096 Dec 19 20:50 ..
+-rw-r--r--  1 cmrailtr cmrailtr  381 May 17  2026 authorized_keys
+-rw-------  1 cmrailtr cmrailtr 1766 May 17  2026 id_rsa
+-rw-r--r--  1 cmrailtr cmrailtr  382 May 17  2026 id_rsa.pub
+drwx------  2 cmrailtr cmrailtr 4096 May 17  2026 putty
+[cmrailtr@s03dd ~]$
+
+[cmrailtr@s03dd ~]$ cat .ssh/authorized_keys
+ssh-rsa AAAAB3NzaC1yc...rGcgyJj
+[cmrailtr@s03dd ~]$
+
+[cmrailtr@s03dd ~]$ cat .ssh/id_rsa
+-----BEGIN RSA PRIVATE KEY-----
+Proc-Type: 4,ENCRYPTED
+DEK-Info: AES-128-CBC,E675FBC3A0E619BB6023D42FD696AD12
+
+gpqTfuBr
+...
+UC9xNaGq8so2xToPq8o
+-----END RSA PRIVATE KEY-----
+[cmrailtr@s03dd ~]$
+
+[cmrailtr@s03dd ~]$ cat .ssh/id_rsa.pub
+ssh-rsa AAAAB3...TsTQJjKrGcgyJj
+[cmrailtr@s03dd ~]$
+
+===
+
+I have the account and password of a remove server. The server has the files: ~/.ssh/id_rsa and ~/.ssh/id_rsa.pub. I have a fresh install of openssh on my local PC. The local PC .ssh directory is effectively empty :~$ ls /home/ian/.ssh -l
+-rw------- 1 ian ian 0 Dec  3 22:53 authorized_keys
+How do I setup my local PC's ssh to make an ssh connection to the remote server?
+
+===
+
+Whitelist my IP at Ken's place...
+
+VentraIP Manage -> Configuration --> SSH Access
+Username: cmrailtr
+Hostname: s03dd.syd6.hostingplatform.net.au
+Port: 2683
+This device's IP Address: 2001:8004:6ba0:dd30:56a3:9ee6:5a18:23c7
+
+===
+
+ian@laptop:~$ ssh cmrailtr@s03dd.syd6.hostingplatform.net.au -p 2683
+The authenticity of host '[s03dd.syd6.hostingplatform.net.au]:2683 ([2400:b800:8::15]:2683)' can't be established.
+ED25519 key fingerprint is: SHA256:JxwSeOObTCmRTK6UKaECQfCDAvPbjoRTxnc0EVdsot0
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '[s03dd.syd6.hostingplatform.net.au]:2683' (ED25519) to the list of known hosts.
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+cmrailtr@s03dd.syd6.hostingplatform.net.au's password: 
+[cmrailtr@s03dd ~]$ 
+
+===
+
+[cmrailtr@s03dd ~]$ ls ~/.ssh/ -l
+total 28
+-rw-r--r-- 1 cmrailtr cmrailtr  381 May 17  2026 authorized_keys
+-rw------- 1 cmrailtr cmrailtr 1766 May 17  2026 id_rsa
+-rw-r--r-- 1 cmrailtr cmrailtr  382 May 17  2026 id_rsa.pub
+drwx------ 2 cmrailtr cmrailtr 4096 May 17  2026 putty
+[cmrailtr@s03dd ~]$ 
+
+
+===
+
+ian@laptop:~$ ls ~/.ssh/ -l
+total 8
+-rw------- 1 ian ian   0 Dec  3 22:53 authorized_keys
+-rw------- 1 ian ian 806 Dec 20 19:36 known_hosts
+-rw-r--r-- 1 ian ian 142 Dec 20 19:36 known_hosts.old
+ian@laptop:~$ 
+
+ian@laptop:~$ cat ~/.ssh/known_hosts
+|1|PEn7Vh...hI7q9NPp
+|1|n8PGQC...JRdqhUPV
+|1|tlIktv...BvUrCo2LM=
+ian@laptop:~$ 
+
+ian@laptop:~$ cat ~/.ssh/known_hosts.old
+|1|PEn7Vh....hI7q9NPp
+ian@laptop:~$ 
+===
+
+Optional: Add a ~/.ssh/config shortcut
+
+Once working, you can avoid typing user, host, or custom ports every time:
+
+For Option 3 (password-based login), you don't need an identity file at all. Leave IdentityFile and IdentitiesOnly out:
+
+Local PC ~/.ssh/config
+
+Host cmrt
+    HostName s03dd.syd6.hostingplatform.net.au
+    User cmrailtr
+    Port 2683
+
+
+Set chmod 600 ~/.ssh/config, then connect with ssh my-remote.
+
+===
+
+ian@laptop:~/.ssh$ touch config
+ian@laptop:~/.ssh$ ls -l
+total 8
+-rw------- 1 ian ian   0 Dec  3 22:53 authorized_keys
+-rw-rw-r-- 1 ian ian   0 Dec 20 19:53 config
+-rw------- 1 ian ian 806 Dec 20 19:36 known_hosts
+-rw-r--r-- 1 ian ian 142 Dec 20 19:36 known_hosts.old
+ian@laptop:~/.ssh$ chmod 660 config
+ian@laptop:~/.ssh$ ls -l
+total 8
+-rw------- 1 ian ian   0 Dec  3 22:53 authorized_keys
+-rw-rw---- 1 ian ian   0 Dec 20 19:53 config
+-rw------- 1 ian ian 806 Dec 20 19:36 known_hosts
+-rw-r--r-- 1 ian ian 142 Dec 20 19:36 known_hosts.old
+ian@laptop:~/.ssh$ chmod 600 config
+ian@laptop:~/.ssh$ ls -l
+total 8
+-rw------- 1 ian ian   0 Dec  3 22:53 authorized_keys
+-rw------- 1 ian ian   0 Dec 20 19:53 config
+-rw------- 1 ian ian 806 Dec 20 19:36 known_hosts
+-rw-r--r-- 1 ian ian 142 Dec 20 19:36 known_hosts.old
+ian@laptop:~/.ssh$ 
+
+ian@laptop:~/.ssh$ cat config
+Host cmrt
+    HostName s03dd.syd6.hostingplatform.net.au
+    User cmrailtr
+    Port 2683
+ian@laptop:~/.ssh$
+
+Use $ ssh -G ssh_config_file_name
+===
+
+ssh my-remote
+ssh cmrt
+
+ian@laptop:~$ ssh cmrt
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+cmrailtr@s03dd.syd6.hostingplatform.net.au's password: 
+[cmrailtr@s03dd ~]$ 
+===
+
+Generate a list of options for the config file...
+ian@laptop:~/.ssh$ ssh -G cmrt
+host cmrt
+user cmrailtr
+hostname s03dd.syd6.hostingplatform.net.au
+port 2683
+... 
+
+===
+
+Can the password be included in the ~/.ssh/config file?
+
+No. OpenSSH's ~/.ssh/config does not support a password directive—putting a password in it will cause an error when you try to connect.
+
+That design is intentional: ssh_config is a plain-text client file, so storing credentials there would expose passwords on disk and break SSH's interactive authentication flow.
+
+===
+
+pw: S-12-]
+
+```
 
