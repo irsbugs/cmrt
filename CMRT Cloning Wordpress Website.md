@@ -17,7 +17,7 @@ Once a cloned website has been created, then all development, changes and testin
 ## WordPress Management
 
 
-![WordPress Management](images/clone/c1)
+![WordPress Management](images/clone/c01.png)
 
 
 
