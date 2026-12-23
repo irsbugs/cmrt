@@ -1,6 +1,13 @@
 # Cloning WordPress Website
 
-The CMRT website is at cmrailtrail.org.au on VentraIP hosting systems.
+## Introduction
+
+On the VentraIP hosting system the CMRT WordPress website is at the top domain of: *cmrailtrail.org.au*.
+
+The creating of sub-domains is supported. E.g. The CiviCRM standalone application is in the sub-domain: *crm.cmrailtrail.org.au*
+
+The VnetraIP CPanel has a WordPress Management section, which provides the feature of making a *clone* the website into a sub-domain. 
+
 
 The VentraIP CPanel -> Tools -> Domains -> WordPress Management displays the WordPress Toolkit. For the Castlemaine-Maryborough Rail Trail there is the *Clone* button.
 
