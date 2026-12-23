@@ -14,6 +14,11 @@ Prior to cloning it is recommended that a backup of the WordPress website files 
 
 Once a cloned website has been created, then all development, changes and testing are performed on the clone. With the cloned website performing OK after being change the WordPress management facility called *Data Copy* to move the staging websites data and database to the production website. 
 
+## WordPress Management
+
+
+![WordPress Management](/images/clone/c1)
+
 
 
 Data Copy creates a restore point.
@@ -21,7 +26,7 @@ Data Copy creates a restore point.
 
 
 
-Upon clicking *Clone* then the *Clone Castlemaine-Maryborough Rail Trail* screen is displayed.
+Upon clicking *Clone* then the *Clone Castlemaine Maryborough Rail Trail* screen is displayed.
 
 ```
 Location
