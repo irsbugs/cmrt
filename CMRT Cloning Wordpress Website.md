@@ -16,10 +16,11 @@ Once a cloned website has been created, then all development, changes and testin
 
 ## WordPress Management
 
+This is provided by VentraIP as part of CPanel. Login directly to CPanel of select it from the VIP login...
+![CPanel select](images/clone/c01.png)
 
-![WordPress Management](images/clone/c01.png)
-
-
+In CPanel either click on *WordPress Management* in the left hand panel...
+![WordPress Management select](/images/clone/c02.png)
 
 Data Copy creates a restore point.
 
