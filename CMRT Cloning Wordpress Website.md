@@ -6,7 +6,7 @@ On the VentraIP hosting system the CMRT WordPress website is at the top domain o
 
 The creating of sub-domains is supported. E.g. The CiviCRM standalone application is in the sub-domain: *crm.cmrailtrail.org.au*
 
-The VentraIP CPanel has a *WordPress Management* section, which provides the facility of making a *clone* the of website into a sub-domain. 
+The VentraIP CPanel has a *WordPress Management* section, which provides the facility of making a *clone* the of the main website into a sub-domain. 
 a
 The VentraIP `CPanel -> Tools -> Domains -> WordPress Management` displays the WordPress Toolkit. For the Castlemaine Maryborough Rail Trail there is the *Clone* button. You can set the name of the sub-domain for the cloned website. Commonly used names are *staging.cmrailtrail.org.au* and *dev.cmrailtrail.org.au*.
 
