@@ -30,6 +30,56 @@ Favicon Logo as PNG
 
 WordPress Header as text in the SVG file
 
-![Wordpress Header Logo](images/logo/logo_title_2027_v1.txt) 
+```svg
+<g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="Layer 1" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Layer 2">
+    <rect
+       x="10"
+       y="10"
+       width="80"
+       height="40"
+       rx="20"
+       ry="20"
+       fill="#222926"
+       id="rect1" />
+    <text
+       x="50"
+       y="30.5"
+       fill="#c88a2b"
+       font-family="Lato, 'Liberation Sans', sans-serif"
+       font-size="18"
+       font-weight="700"
+       text-anchor="middle"
+       dominant-baseline="central"
+       id="text1">CMRT</text>
+    <text
+       x="104"
+       y="23"
+       fill="#ffffff"
+       font-family="Lato, 'Liberation Sans', sans-serif"
+       font-size="15.5"
+       font-weight="400"
+       dominant-baseline="central"
+       id="text2"><tspan
+         x="104"
+         dy="0"
+         id="tspan1">Castlemaine Maryborough</tspan><tspan
+         x="104"
+         dy="19"
+         id="tspan2">Rail Trail</tspan></text>
+  </g>
+</svg>
+
+```
+
+Display file
+
+images/logo/logo_title_2027_v1.txt
 
 
