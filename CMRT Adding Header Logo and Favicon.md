@@ -33,6 +33,14 @@ Note that *Safe SVG* works out of the box with no extra configuration required, 
 
 With *Safe SVG* activated, the .svg files may be uploaded. Go to *Media → Add New Media File* and upload the .svg logo.
 
+## Changing the Favicon
+
+Update the site favicon (browser tab icon)
+
+Appearance → Customize → Site Identity, click Select site icon (or Change image), choose the square image, and click Publish.
+
+Verification: The tiny icon in your Firefox browser tab updates to the new CMRT emblem.
+
 
 ## Displaying the SVG and PNG files...
 
