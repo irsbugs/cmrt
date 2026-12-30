@@ -2,28 +2,28 @@
 
 ## Introduction
 
-WordPress supports a Header Logo added to the top left-hand side of the Header. This Logo may contain the logo graphic and the title. It may be a Scalable Vector Graphics (SVG) file. The logo graphic may also be used as the icon that is displayed in the Web-browser tab (Favicon). For WordPress the icon file should be a Portable Network Graphics (PNG) file. Using a SVG editor, like *Inkscape*, there is a feature to *Export* the graphic to a .png file with the desired 512 x 512 pixel size.
+WordPress supports a Header Logo added to the top left-hand side of the Header. This Logo may contain the logo graphic and the title. There are advantages in the file being a Scalable Vector Graphics (SVG) file. Ideally the logo graphic may also be used as the icon that is displayed in the Web-browser tab, the *Favicon*. However if the logo is unsuitable as a favicon then a replacement graphic needs to be created. For WordPress the icon file should be a Portable Network Graphics (PNG) file. Using a SVG editor, like *Inkscape*, there is a feature to *Export* the graphic to a .png file with the desired 512 x 512 pixel size to meet WordPress requirements.
 
 ## Install Inkscape
 
-Inkscape may be installed on a Ubuntu PC with the command `snap install inkscape`
+Inkscape, a Scalable Vector Graphics editor, may be installed on a Ubuntu PC with the command `$ snap install inkscape`
 
 
 ## Create Logo
 
-The Logo is created using the *Inkscape* application. The mouse can be used to build the logo, however it is difficult to get dimensions exact. They can be set more exactly using the fields displayed in Inkscape. Alternatively the .svg file can be edited with a text editor, like pluma, and dimensions displayed as 49.999876 can be set to 50.
+The Logo is created using the *Inkscape* application. The mouse can be used to build the logo, however it is difficult to get dimensions exact. They can be set more exactly using the fields displayed in Inkscape. Alternatively the .svg file can be edited with a text editor, like pluma, and dimensions displayed as 49.999876 can be set to 50, etc.
 
-Inkscape layering is used during creation of the Logo svg file. This aids in editing the graphic.
+Inkscape *layers* is a handy feature to use during the creation of the Logo svg file. This aids in editing the graphic.
 
 ## Exporting Logo for Favicon
 
-WordPress expects the *Favicon* to be a 512 x 512 pixel .png file. Inkscape provides an *Export* feature that provides this capability.
+WordPress expects the *Favicon* to be a 512 x 512 pixel .png file. Inkscape provides an *Export* feature that provides this capability. The layer in Inkscape may be used to create a square coloured background. This helps with exporting to png to have dimensions of 512 x 512.
 
 ## SVG files blocked from uploading to WordPress
 
-WordPress blocks .svg uploads by default because SVG files are XML-based and can contain malicious JavaScript (creating a Cross-Site Scripting / XSS security risk if uploaded by untrusted users or downloaded from unknown sources).
+WordPress blocks .svg uploads by default because SVG files are XML-based and can contain malicious JavaScript, creating a Cross-Site Scripting / XSS security risk if uploaded by untrusted users or downloaded from unknown sources.
 
-Since a SVG file will be used for the header logo the following to handles it:
+Since a SVG file will be used for the header logo the following is performed to allow its uploading:
 
 Use a the WordPress Plugin Safe SVG (by 10up). Install the plugin and then *Activate*.
 
@@ -31,22 +31,22 @@ Note that *Safe SVG* works out of the box with no extra configuration required, 
 
 ## Uploading to Media
 
-With *Safe SVG* activated, the .svg files may be uploaded. Go to *Media → Add New Media File* and upload the .svg logo.
+With *Safe SVG* activated, the .svg files may be uploaded. Go to *Media → Add New Media File* and upload the .svg logo. Also upload the ,png favicon.
 
 ## Changing the Favicon
 
-Update the site favicon (browser tab icon)
+Update the site favicon (browser tab icon).
 
-Appearance → Customize → General Settings → Site Identity, click on Change image, choose the square image, and click Publish.
+*Appearance → Customize → General Settings → Site Identity*, click on *Change image*, choose the square favivon image, and click *Publish*.
 
 Verification: The tiny icon in your Firefox browser tab updates to the new CMRT emblem.
 
 ## Changing the Page Header Logo and Title
 
-Go to Divi → Theme Options. 
-Right near the top under the General tab, find the Logo row, click Upload, select the new transparent logo from your Media Library, and click Set As Logo. Scroll down and click the green Save Changes button.
+Go to *Divi → Theme Options*. 
+Right near the top under the *General* tab, find the *Logo* row, click *Upload*, select the new transparent logo from your Media Library, and click *Set As Logo*. Scroll down and click the green *Save Changes* button.
 
-Verification: Refresh staging.cmrailtrail.org.au (Ctrl + Shift + R) and check that the new logo sits cleanly in the top-left of the dark green header bar.
+Verification: Refresh *staging.cmrailtrail.org.au* (Ctrl + Shift + R) and check that the new logo sits cleanly in the top-left of the dark green header bar.
 
 
 ## Displaying the SVG and PNG files...
@@ -56,7 +56,9 @@ Wordpress Header Logo. Note that the title, to the right of the logo, is written
 ![Wordpress Header Logo](images/logo/logo_title_2027_v1.svg) 
 
 
-Favicon Logo as SVG
+Favicon Logo as SVG.
+
+This was too dark to be used as a favicon. After its size is reduced to fit into a browser tab the orange colour lettering of *CMRT* is lost.
 
 ![Favicon as SVG](images/logo/logo_square_2027_v1.svg)
 
