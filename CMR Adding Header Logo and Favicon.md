@@ -15,3 +15,5 @@ Inkscape may be installed on a Ubuntu PC with the command `snap install inkscape
 
 ## Uploading file to WordPress
 
+Wordpress Header Logo
+![Wordpress Header Logo](images/logo/logo_title_2027_v1.svg) 
