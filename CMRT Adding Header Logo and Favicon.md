@@ -58,14 +58,17 @@ Wordpress Header Logo. Note that the title, to the right of the logo, is written
 
 Favicon Logo as SVG.
 
-This was too dark to be used as a favicon. After its size is reduced to fit into a browser tab the orange colour lettering of *CMRT* is lost.
+This was too dark to be used as a favicon. After its size is reduced to fit into a browser tab the orange colour lettering of *CMRT* is lost. The actual Logo is an oblong shape and will not transform to the square 512 x 512 pixels for the png file. To overcome this a square dark green background was added.
 
 ![Favicon as SVG](images/logo/logo_square_2027_v1.svg)
 
 Favicon Logo as PNG
 
-![Favicon as SVG](images/logo/logo_square_2027_v1.png)
+![Favicon as PNG](images/logo/logo_square_2027_v1.png)
 
+Due to the small size of the favicon in a browser tab and the dark colours the above is unsuitable as a favicon. The following was drafted as an alternative. It's lower layer is a white square which is not visible in this document.
+
+![Favicon V4 as PNG](images/logo/_square_2027_v4.png)
 
 ## Contents of the SVG files
 
