@@ -37,9 +37,16 @@ With *Safe SVG* activated, the .svg files may be uploaded. Go to *Media → Add 
 
 Update the site favicon (browser tab icon)
 
-Appearance → Customize → Site Identity, click Select site icon (or Change image), choose the square image, and click Publish.
+Appearance → Customize → General Settings → Site Identity, click on Change image, choose the square image, and click Publish.
 
 Verification: The tiny icon in your Firefox browser tab updates to the new CMRT emblem.
+
+## Changing the Page Header Logo and Title
+
+Go to Divi → Theme Options. 
+Right near the top under the General tab, find the Logo row, click Upload, select the new transparent logo from your Media Library, and click Set As Logo. Scroll down and click the green Save Changes button.
+
+Verification: Refresh staging.cmrailtrail.org.au (Ctrl + Shift + R) and check that the new logo sits cleanly in the top-left of the dark green header bar.
 
 
 ## Displaying the SVG and PNG files...
