@@ -30,7 +30,7 @@ Favicon Logo as PNG
 
 WordPress Header as text in the SVG file
 
-```svg
+```xml
 <g
      inkscape:groupmode="layer"
      id="layer1"
