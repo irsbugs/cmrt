@@ -2,7 +2,7 @@
 
 ## Introduction
 
-WordPress supports a Header Logo added to the top left-hand side of the Header. This Logo may contains the logo graphic and the title. It may be a Scalable Vector Graphics (SVG) file. The logo grahic may also be used as the icon that is displayed in the Web-browser tab (Favicon). For WordPress the icon file should be a Portable Network Graphics (PNG) file. Using a SVG editor, like *Inkscape*, there is a feature to *Export* the graphic to a .png file with the desired 512 x 512 pixel size.
+WordPress supports a Header Logo added to the top left-hand side of the Header. This Logo may contains the logo graphic and the title. It may be a Scalable Vector Graphics (SVG) file. The logo graphic may also be used as the icon that is displayed in the Web-browser tab (Favicon). For WordPress the icon file should be a Portable Network Graphics (PNG) file. Using a SVG editor, like *Inkscape*, there is a feature to *Export* the graphic to a .png file with the desired 512 x 512 pixel size.
 
 ## Install Inkscape
 
@@ -11,9 +11,17 @@ Inkscape may be installed on a Ubuntu PC with the command `snap install inkscape
 
 ## Create Logo
 
+The Logo is created using the *Inkscape* application. The mouse can be used to build the logo, however it is difficult to get dimensions exact. They can be set more exactly using the fields displayed in Inkscape. Alternatively the .svg file can be edited with a text editor, like pluma, and dimensions displayed as 49.999876 can be set to 50.
+
+Inkscape layering is used during creation of the Logo svg file. This aids in editing the graphic.
+
 ## Exporting Logo for Favicon
 
+WordPress expects the *Favicon* to be a 512 x 512 pixel .png file. Inkscape provides an *Export* feature that provides this capability.
+
 ## Uploading file to WordPress
+
+## Displaying the SVG and PNG files...
 
 Wordpress Header Logo. Note that the title, to the right of the logo, is written in a white font and is therefore not displayed.
 
@@ -27,6 +35,9 @@ Favicon Logo as SVG
 Favicon Logo as PNG
 
 ![Favicon as SVG](images/logo/logo_square_2027_v1.png)
+
+
+## Contents of the SVG files
 
 WordPress Header as text in the SVG file. Note that *Layer1* is empty. It is reserved for adding the dark green backgroup during development.
 
