@@ -15,7 +15,7 @@ Inkscape may be installed on a Ubuntu PC with the command `snap install inkscape
 
 ## Uploading file to WordPress
 
-Wordpress Header Logo. Note the title to the right of the logo, is written in a white font and is therefore not displayed.
+Wordpress Header Logo. Note that the title, to the right of the logo, is written in a white font and is therefore not displayed.
 
 ![Wordpress Header Logo](images/logo/logo_title_2027_v1.svg) 
 
