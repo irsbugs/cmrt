@@ -68,7 +68,7 @@ Favicon Logo as PNG
 
 Due to the small size of the favicon in a browser tab and the dark colours the above is unsuitable as a favicon. The following was drafted as an alternative. It's lower layer is a white square which is not visible in this document.
 
-![Favicon V4 as PNG](images/logo/_square_2027_v4.png)
+![Favicon V4 as PNG](images/logo/logo_square_2027_v4.png)
 
 ## Contents of the SVG files
 
