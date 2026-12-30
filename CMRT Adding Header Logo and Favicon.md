@@ -37,7 +37,7 @@ With *Safe SVG* activated, the .svg files may be uploaded. Go to *Media → Add 
 
 Update the site favicon (browser tab icon).
 
-*Appearance → Customize → General Settings → Site Identity*, click on *Change image*, choose the square favivon image, and click *Publish*.
+*Appearance → Customize → General Settings → Site Identity*, click on *Change image*, choose the square favicon image, and click *Publish*.
 
 Verification: The tiny icon in your Firefox browser tab updates to the new CMRT emblem.
 
@@ -157,7 +157,7 @@ WordPress Header as text in the SVG file. Note that *Layer1* is empty. It is res
 
 ```
 
-The Logo only as text in the SVG file...
+The Logo only as text in the SVG file, but was too dark to be a favicon...
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
