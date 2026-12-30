@@ -51,7 +51,7 @@ Verification: Refresh *staging.cmrailtrail.org.au* (Ctrl + Shift + R) and check 
 
 ## Displaying the SVG and PNG files...
 
-Wordpress Header Logo. Note that the title, to the right of the logo, is written in a white font and is therefore not displayed.
+Wordpress Header Logo. Note that the title, to the right of the logo, is written in a white font and is therefore not visible in this document as it also has a white background.
 
 ![Wordpress Header Logo](images/logo/logo_title_2027_v1.svg) 
 
