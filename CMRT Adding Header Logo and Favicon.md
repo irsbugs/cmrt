@@ -28,10 +28,9 @@ Favicon Logo as PNG
 
 ![Favicon as SVG](images/logo/logo_square_2027_v1.png)
 
-WordPress Header as text in the SVG file
+WordPress Header as text in the SVG file. Note that *Layer1* is empty. It is reserved for adding the dark green backgroup during development.
 
 ```xml
-
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
    viewBox="0 0 320 60"
@@ -67,7 +66,7 @@ WordPress Header as text in the SVG file
      inkscape:window-y="28"
      inkscape:window-maximized="1"
      inkscape:current-layer="layer1" />
-<g
+  <g
      inkscape:groupmode="layer"
      id="layer1"
      inkscape:label="Layer 1" />
