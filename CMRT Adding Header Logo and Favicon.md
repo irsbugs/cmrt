@@ -31,6 +31,42 @@ Favicon Logo as PNG
 WordPress Header as text in the SVG file
 
 ```xml
+
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 320 60"
+   width="320"
+   height="60"
+   role="img"
+   aria-label="CMRT — Castlemaine Maryborough Rail Trail"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="logo_title_2027_v1.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.809375"
+     inkscape:cx="71.271534"
+     inkscape:cy="20.344545"
+     inkscape:window-width="1366"
+     inkscape:window-height="678"
+     inkscape:window-x="0"
+     inkscape:window-y="28"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
 <g
      inkscape:groupmode="layer"
      id="layer1"
