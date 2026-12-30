@@ -19,7 +19,20 @@ Inkscape layering is used during creation of the Logo svg file. This aids in edi
 
 WordPress expects the *Favicon* to be a 512 x 512 pixel .png file. Inkscape provides an *Export* feature that provides this capability.
 
-## Uploading file to WordPress
+## SVG files blocked from uploading to WordPress
+
+WordPress blocks .svg uploads by default because SVG files are XML-based and can contain malicious JavaScript (creating a Cross-Site Scripting / XSS security risk if uploaded by untrusted users or downloaded from unknown sources).
+
+Since a SVG file will be used for the header logo the following to handles it:
+
+Use a the WordPress Plugin Safe SVG (by 10up). Install the plugin and then *Activate*.
+
+Note that *Safe SVG* works out of the box with no extra configuration required, and automatically sanitizes SVGs on upload. However after performing the SVG file uploading it is good practice to *Deactivate* the *Safe SVG* plugin.
+
+## Uploading to Media
+
+With *Safe SVG* activated, the .svg files may be uploaded. Go to *Media → Add New Media File* and upload the .svg logo.
+
 
 ## Displaying the SVG and PNG files...
 
