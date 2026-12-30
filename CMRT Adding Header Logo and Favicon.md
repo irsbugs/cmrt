@@ -28,5 +28,8 @@ Favicon Logo as PNG
 
 ![Favicon as SVG](images/logo/logo_square_2027_v1.png)
 
+WordPress Header as text in the SVG file
+
+![Wordpress Header Logo](images/logo/logo_title_2027_v1.txt) 
 
 
