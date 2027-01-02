@@ -322,5 +322,12 @@ The .svg code that is used to create the favicon which is just the orange letter
 </svg>
 ```
 
+## Example 1 of png vs.svg
 
+LibreOffice Writer accepts images of types .png and .svg. The follow is a screenshot of a LO Writer document that has both files as they were originally and as they are stretched to fill the width or the page.
 
+![a4_svg_demo_1](images/logo/a4_svg_demo_1.png)
+
+Demo 2
+
+![a4_svg_demo_2](images/logo/a4_svg_demo_2.png)
